@@ -327,6 +327,10 @@ button:active {
   background: white;
   color: var(--secondary);
   width: 50px;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .btn-action {
   flex-grow: 1;
